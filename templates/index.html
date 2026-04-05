@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel AI</title>
+    <!-- Modern Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Cursor Glow Element -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Parallax Background Elements -->
+    <div class="background-container" id="bgContainer">
+        <div class="bg-particle one"></div>
+        <div class="bg-particle two"></div>
+        <div class="bg-particle three"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="glass-container">
+        <h1 class="glow-text">Sentinel AI</h1>
+        <h2 class="subtitle">Anjana’s Personal AI Assistant</h2>
+        
+        <div class="orb-container">
+            <div class="orb state-listening" id="aiOrb"></div>
+        </div>
+
+        <div class="status-text-container">
+            <p id="statusText" class="status-message">Listening...</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
